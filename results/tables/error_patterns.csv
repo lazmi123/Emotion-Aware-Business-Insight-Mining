@@ -1,0 +1,10 @@
+task,error_pattern,count,denominator,denominator_label,share_pct
+Sentiment,Total errors,406,5955,test reviews,6.82
+Sentiment,Negative -> Positive,125,406,sentiment errors,30.79
+Sentiment,Positive -> Negative,281,406,sentiment errors,69.21
+Emotion,Total errors,2027,5817,test reviews,34.85
+Emotion,Happy -> Love,880,2027,emotion errors,43.41
+Emotion,Love -> Happy,415,2027,emotion errors,20.47
+Emotion,Happy <-> Love combined,1295,2027,emotion errors,63.89
+Emotion,Fear errors,85,110,Fear reviews,77.27
+Emotion,Five largest directional confusions,1712,2027,emotion errors,84.46

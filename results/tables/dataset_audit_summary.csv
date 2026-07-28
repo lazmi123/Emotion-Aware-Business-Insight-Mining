@@ -1,0 +1,6 @@
+audit_item,dataset_1,dataset_2
+Raw records,78130,3587
+Missing original text,0,0
+Exact duplicates removed,3056,0
+Final records,75074,3587
+Empty text_ml after deduplication,243,0

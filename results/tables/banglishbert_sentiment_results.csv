@@ -1,0 +1,20 @@
+evaluation_stage,metric,standard,weighted_selected
+Validation,Accuracy,0.9275,0.927
+Validation,Macro-F1,0.8765,0.8787
+Validation,Negative recall,0.8283,0.8605
+Validation,Negative F1,0.7972,0.8022
+Validation,Missed Negative reviews,176,143
+Validation,False complaint alerts,256,292
+Protected test,Accuracy,,0.9318
+Protected test,Macro precision,,0.8679
+Protected test,Macro recall,,0.9105
+Protected test,Macro-F1,,0.8871
+Protected test,Weighted-F1,,0.9337
+Negative class,Precision,,0.7621
+Negative class,Recall,,0.878
+Negative class,F1,,0.816
+Negative class,Support,,1025
+Positive class,Precision,,0.9738
+Positive class,Recall,,0.943
+Positive class,F1,,0.9582
+Positive class,Support,,4930

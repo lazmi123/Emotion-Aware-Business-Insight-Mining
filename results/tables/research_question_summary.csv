@@ -1,0 +1,5 @@
+research_question,main_finding,key_evidence,required_boundary
+RQ1: Sentiment classification,Weighted BanglishBERT outperformed Linear SVM,Macro-F1: 0.8871 vs 0.8220; gain: 0.0650; Negative F1: 0.8160,Result applies to the fixed protected test partition
+RQ2: Emotion classification,Weighted BanglishBERT outperformed Logistic Regression,Macro-F1: 0.5352 vs 0.4593; gain: 0.0759,Performance remained uneven and weakest for Fear
+RQ3: Class weighting,Weighting improved minority-sensitive performance in both tasks,Higher Negative recall/F1; higher minority-emotion and Fear F1,"Precision, accuracy, Weighted-F1, and false-alert trade-offs remained"
+RQ4: Business evidence,"Separate WHAT, WHERE, and HOW evidence supported eight controlled themes",Dataset 2 aspects; Dataset 1 categories and negative emotions; 18 indicators; 4 pilot designs,"No row linkage, causal claim, pooled estimate, or deployment conclusion"

@@ -1,0 +1,6 @@
+metric,standard,weighted
+Accuracy,0.6976,0.649
+Balanced accuracy,0.4954,0.5705
+Macro-F1,0.4963,0.5462
+Minority-emotion mean F1,0.3854,0.4807
+Fear F1,0.032,0.2512

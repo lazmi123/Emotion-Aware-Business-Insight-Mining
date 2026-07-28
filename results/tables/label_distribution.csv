@@ -1,0 +1,8 @@
+label_type,label,count,percentage
+Sentiment,Positive,64293,85.64
+Sentiment,Negative,10781,14.36
+Emotion,Happy,44293,59.0
+Emotion,Love,20000,26.64
+Emotion,Sadness,6494,8.65
+Emotion,Anger,3134,4.17
+Emotion,Fear,1153,1.54
