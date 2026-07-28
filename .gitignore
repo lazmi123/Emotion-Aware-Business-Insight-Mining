@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+*.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Data (raw datasets are never committed - see data/README.md)
+data/raw/
+data/processed/
+
+# Model artifacts / training runs
+runs/
+checkpoints/
+*.bin
+*.safetensors
+*.pt
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Rendered slide exports (regenerate from slides/presentation.md)
+slides/*.pdf
+slides/*.pptx
+slides/*.html
+src/*.egg-info/
