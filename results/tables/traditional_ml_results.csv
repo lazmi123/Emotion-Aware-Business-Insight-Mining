@@ -1,0 +1,15 @@
+metric,sentiment_linear_svm,emotion_logistic_regression
+Selected configuration,"C=0.5, balanced","C=2.0, balanced, one-vs-rest"
+Validation Macro-F1,0.8062,0.4713
+Test accuracy,0.8878,0.5989
+Test Macro-F1,0.822,0.4593
+Test Weighted-F1,0.893,0.6087
+Negative precision,0.6364,
+Negative recall,0.8127,
+Negative F1,0.7138,
+Minority-emotion mean F1,,0.3639
+Anger F1,,0.4829
+Fear F1,,0.1435
+Happy F1,,0.7012
+Love F1,,0.5033
+Sadness F1,,0.4655

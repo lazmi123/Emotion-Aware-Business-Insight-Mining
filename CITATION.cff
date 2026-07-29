@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you reference this work, please cite it as below."
+title: >-
+  Emotion-Aware Sentiment Classification and Aspect-Informed Business
+  Insight Mining from Bangladeshi E-Commerce Reviews: A Comparison of
+  BanglishBERT and Traditional Machine Learning
+type: thesis
+authors:
+  - family-names: "Al Ifaque"
+    given-names: "Abdullah"
+  - family-names: "Chowdhury"
+    given-names: "Lazmi Mehedi"
+  - family-names: "Bipasha"
+    given-names: "Tasnima Tabassum"
+  - family-names: "Chowdhury"
+    given-names: "Ariyana Rubaiya"
+date-released: 2026-07-19
+institution:
+  name: "Bangladesh University of Professionals (BUP)"
+keywords:
+  - BanglishBERT
+  - Bangla natural language processing
+  - sentiment classification
+  - emotion classification
+  - e-commerce reviews
+  - aspect-based sentiment analysis
+  - class-weighted learning
+license: MIT
+repository-code: "https://github.com/"
+abstract: >-
+  This study develops an emotion-aware sentiment classification and
+  aspect-informed business insight framework for Bangladeshi e-commerce
+  reviews, comparing TF-IDF-based traditional machine learning with
+  standard and class-weighted BanglishBERT for binary sentiment and
+  five-class emotion classification, and organizing business evidence
+  through a controlled WHAT-WHERE-HOW framework.

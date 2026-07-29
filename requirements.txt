@@ -1,0 +1,12 @@
+# Core dependencies: preprocessing, TF-IDF baselines, evaluation, business-insight synthesis.
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+
+# Results, figures, and the interactive dashboard.
+matplotlib>=3.8
+plotly>=5.20
+kaleido>=0.2.1
+
+# Tests.
+pytest>=8.0

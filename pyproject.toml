@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "emotion-aware-mining"
+version = "1.0.0"
+description = "Emotion-Aware Sentiment Classification and Aspect-Informed Business Insight Mining from Bangladeshi E-Commerce Reviews"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Abdullah Al Ifaque" },
+    { name = "Lazmi Mehedi Chowdhury" },
+    { name = "Tasnima Tabassum Bipasha" },
+    { name = "Ariyana Rubaiya Chowdhury" },
+]
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+training = [
+    "torch>=2.2",
+    "transformers>=4.40",
+    "datasets>=2.19",
+    "accelerate>=0.30",
+]
+dashboard = [
+    "plotly>=5.20",
+    "matplotlib>=3.8",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.5",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+# C408: `dict(...)` is used intentionally in places for readability with many kwargs.
+ignore = ["C408"]

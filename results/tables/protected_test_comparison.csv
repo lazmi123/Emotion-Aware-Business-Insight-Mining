@@ -1,0 +1,3 @@
+task,traditional_model,traditional_macro_f1,banglishbert_macro_f1,absolute_gain
+Sentiment,Linear SVM,0.822,0.8871,0.065
+Emotion,Logistic Regression,0.4593,0.5352,0.0759

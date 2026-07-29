@@ -1,0 +1,8 @@
+metric,result
+Test reviews,5817
+Accuracy,0.6515
+Macro-F1,0.5352
+Weighted-F1,0.6604
+Minority-emotion mean F1,0.4572
+Fear F1,0.2174
+Fear support,110

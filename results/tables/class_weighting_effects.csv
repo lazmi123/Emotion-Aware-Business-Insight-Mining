@@ -1,0 +1,14 @@
+task,metric,standard,weighted,observed_effect
+Sentiment,Accuracy,0.9275,0.927,Slight decrease
+Sentiment,Macro-F1,0.8765,0.8787,Improved
+Sentiment,Negative precision,0.7683,0.7513,Decreased
+Sentiment,Negative recall,0.8283,0.8605,Improved
+Sentiment,Negative F1,0.7972,0.8022,Improved
+Sentiment,Missed Negative reviews,176,143,Reduced
+Sentiment,False complaint alerts,256,292,Increased
+Emotion,Accuracy,0.6976,0.649,Decreased
+Emotion,Balanced accuracy,0.4954,0.5705,Improved
+Emotion,Macro-F1,0.4963,0.5462,Improved
+Emotion,Weighted-F1,0.6844,0.6574,Decreased
+Emotion,Minority-emotion mean F1,0.3854,0.4807,Improved
+Emotion,Fear F1,0.032,0.2512,Substantially improved

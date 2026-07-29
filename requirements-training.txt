@@ -1,0 +1,11 @@
+# Optional, heavier dependencies needed only to fine-tune BanglishBERT
+# (src/emotion_aware_mining/models/banglishbert.py and
+# src/emotion_aware_mining/pipeline/train_banglishbert.py).
+#
+# Matches the computational environment reported in Sec. 3.10.3 of the
+# thesis: Python 3.12, one NVIDIA T4 GPU, CUDA 12.8.
+torch>=2.2
+transformers>=4.40
+datasets>=2.19
+accelerate>=0.30
+sentencepiece>=0.2.0
